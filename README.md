@@ -1,6 +1,6 @@
 <div align="center">
 
-# Café101 — Campus Food Ordering & Delivery Platform
+# Café101 - Campus Food Ordering & Delivery Platform
 
 **Order ahead. Pay online. Track it live. Rate the service.**
 
