@@ -27,7 +27,7 @@ A full-stack ordering and delivery system for a university campus café, running
 2. Create a free customer account, add items to the cart, and place an order for **collection** or **delivery**.
 3. Watch it appear on the **Track Order** page and in your notification bell.
 
-> **Note:** the site is hosted in a university Azure environment, so availability can change. Online payments run in **PayFast's sandbox** — no real money is ever taken.
+> **Note:** the site is hosted in a university Azure environment, so availability can change. Online payments run in **PayFast's sandbox** - no real money is ever taken.
 
 ---
 
