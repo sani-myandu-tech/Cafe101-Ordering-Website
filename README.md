@@ -50,7 +50,7 @@ Because both apps use the same database, an order placed on the website shows up
 
 ### For customers
 - **Menu** with live search, category filters, photos, item details and customer reviews
-- **Instant shopping cart** — add, update quantity or remove without a page reload (AJAX), with live stock checks
+- **Instant shopping cart** - add, update quantity or remove without a page reload (AJAX), with live stock checks
 - **Checkout** for collection or delivery, optional scheduled orders, welcome discount, and VAT-inclusive pricing
 - **Payment** by cash, card, or **PayFast** online payment (sandbox)
 - **Confirmation email** with an itemised summary, and **"your order is ready"** notifications by email and in-app
@@ -66,12 +66,12 @@ Because both apps use the same database, an order placed on the website shows up
 
 ### For managers and owners
 - Dashboard with sales, active orders and low-stock alerts
-- **Business-intelligence reports** — charts and tables for revenue, sales by category, payment methods, peak hours, online vs in-person orders, **delivery performance per driver**, and customer reviews
+- **Business-intelligence reports** - charts and tables for revenue, sales by category, payment methods, peak hours, online vs in-person orders, **delivery performance per driver**, and customer reviews
 - Menu, employee and customer management
 - A **mailbox** that collects customer messages from the Contact page, reviews and scheduled orders
 
 ### Platform
-- **Role-based access control** — each page declares which roles may open it (Customer, Manager, Owner, Delivery staff on the web; Cashier and Head Chef on the desktop app)
+- **Role-based access control** - each page declares which roles may open it (Customer, Manager, Owner, Delivery staff on the web; Cashier and Head Chef on the desktop app)
 - Branded **transactional emails** (reset, welcome, confirmation, ready, delivered) with automatic provider fallback
 - Background watcher that detects orders marked Ready in the desktop app and notifies the customer exactly once
 - Central error logging and friendly error messages
@@ -121,11 +121,11 @@ Site.Master     Shared layout, role-aware navigation, notification bell, help as
 
 ## What this project demonstrates
 
-- **Full-stack delivery** — UI, business logic, relational database and cloud deployment in one product
-- **Integrating real services** — a payment gateway, transactional email and cloud hosting
-- **Security basics** — role-based authorisation on every private page, parameterised SQL, hashed passwords, server-side and client-side validation, secrets kept out of source control
-- **Multi-application design** — a web app and a desktop app sharing one database, kept consistent by design
-- **Product thinking** — notifications, ratings, delivery performance and reports built around what the business actually needs
+- **Full-stack delivery** - UI, business logic, relational database and cloud deployment in one product
+- **Integrating real services** - a payment gateway, transactional email and cloud hosting
+- **Security basics** - role-based authorisation on every private page, parameterised SQL, hashed passwords, server-side and client-side validation, secrets kept out of source control
+- **Multi-application design** - a web app and a desktop app sharing one database, kept consistent by design
+- **Product thinking** - notifications, ratings, delivery performance and reports built around what the business actually needs
 - **Working in a team of seven**, using branches and pull requests
 
 ---
@@ -160,7 +160,7 @@ Things I would improve with more time:
 
 ## My Team
 
-Built by **Group 26 — Code Crafters**, a team of seven students at the University of KwaZulu-Natal.
+Built by **Group 26 - Code Crafters**, a team of seven students at the University of KwaZulu-Natal.
 
 *Development used AI-assisted tools; this was declared in the project report, as the course required.*
 
