@@ -158,7 +158,7 @@ Things I would improve with more time:
 
 ---
 
-## Team
+## My Team
 
 Built by **Group 26 — Code Crafters**, a team of seven students at the University of KwaZulu-Natal.
 
