@@ -141,7 +141,7 @@ git clone https://github.com/sani-myandu-tech/Cafe101-Ordering-Website.git
 1. Open `Cafe101Website.sln` in Visual Studio and restore NuGet packages.
 2. In `Web.config`, replace the placeholder connection string (`YOUR_SERVER`, `YOUR_DATABASE`, `YOUR_USER`, `YOUR_PASSWORD`) with your own SQL Server details.
 3. **Database:** the original schema was provisioned in the course database and is not included here. The scripts in `Database/` add the later changes (delivery tracking, service ratings, ready notifications, order-type constraints). Some of these are also applied automatically at start-up.
-4. *(Optional, for emails)* copy `secrets.config.example` to `secrets.config` and fill in a Gmail App Password or a Brevo key. `secrets.config` is git-ignored — **never commit it**.
+4. *(Optional, for emails)* copy `secrets.config.example` to `secrets.config` and fill in a Gmail App Password or a Brevo key. `secrets.config` is git-ignored - **never commit it**.
 5. Press **F5**.
 
 ---
